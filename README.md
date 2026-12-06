@@ -4,6 +4,8 @@ Windows 语音输入工具，基于豆包 ASR 实现实时语音识别。
 
 > **English summary:** A lightweight Windows voice-input tool written in Rust. It uses the Doubao ASR service for real-time speech recognition: double-tap `Ctrl` (the default tap gesture), configure single-tap or hold-to-talk (release to stop), or use the floating button to start dictation. The recognized text is typed directly into the currently focused window. Portable single executable, no installation required. Licensed under the MIT License.
 
+更新日志见 [CHANGELOG.md](CHANGELOG.md)。
+
 ## 功能特性
 
 - 🎤 **实时语音识别** - 基于豆包 ASR 的高精度语音识别
